@@ -1,0 +1,11 @@
+@RestAPI_HostAddress = http://localhost:5232
+
+GET {{RestAPI_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{RestAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
