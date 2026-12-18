@@ -1,4 +1,5 @@
 using System.ComponentModel.DataAnnotations;
+using RestAPI.Types;
 namespace RestAPI.Models;
 
 public class User
@@ -17,4 +18,6 @@ public class User
 
     [Required]
     public string PasswordUser { get; set; } = string.Empty;
+
+    public UserRole Role { get; set; }
 }

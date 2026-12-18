@@ -1,4 +1,4 @@
-﻿namespace RestAPI.Type.Product;
+﻿namespace RestAPI.Types;
 
 public class ProductType
 {
