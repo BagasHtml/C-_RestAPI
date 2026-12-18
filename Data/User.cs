@@ -1,8 +1,9 @@
-﻿namespace RestAPI.Data;
+﻿using Microsoft.EntityFrameworkCore;
 
-using RestAPI.Models;
+namespace RestAPI.Data;
 
-public class User
+public class User : DbContext
 {
-
+    public AppDbContext(DbContextOptions<User> options) : base(options) { }
+    public DbSet<User> Users { get; set; }
 }
