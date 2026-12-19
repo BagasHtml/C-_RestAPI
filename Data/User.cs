@@ -1,9 +1,10 @@
 ﻿using Microsoft.EntityFrameworkCore;
+using RestAPI.Models;
 
 namespace RestAPI.Data;
 
-public class User : DbContext
+public class AppDbContext(DbContextOptions<AppDbContext> options) : DbContext(options)
 {
-    public AppDbContext(DbContextOptions<User> options) : base(options) { }
-    public DbSet<User> Users { get; set; }
+    DbSet<User> Users { get; set; } = null!;
+    DbSet<Product> Products { get; set; } = null!;
 }

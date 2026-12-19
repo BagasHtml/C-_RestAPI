@@ -1,6 +1,14 @@
+using Microsoft.EntityFrameworkCore;
+using RestAPI.Data;
+
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
+
+var Koneksi = builder.Configuration.GetConnectionString("DefaultConnection");
+
+builder.Services.AddDbContext<AppDbContext>(options =>
+    options.UseMySql(Koneksi, ServerVersion.AutoDetect(Koneksi)));
 
 builder.Services.AddControllers();
 // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi

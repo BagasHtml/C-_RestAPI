@@ -1,4 +1,5 @@
 ﻿using System.ComponentModel.DataAnnotations;
+using RestAPI.Types;
 
 namespace RestAPI;
 
@@ -10,10 +11,10 @@ public class Product
     [Required]
     [MaxLength(100)]
     public string ProductName { get; set; } = string.Empty;
-    public Product Product { get; set; }
+    public ProductType ProductEnum { get; set; }
 
     [Required]
     [MaxLength(30)]
-    public decimal ProductWeigth { get; set; } = decimal.Empty;
-    public int ProductTotal { get; set; } = int.Empty;
+    public decimal ProductWeigth { get; set; }
+    public int ProductTotal { get; set; }
 }

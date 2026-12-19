@@ -1,7 +1,6 @@
 ﻿using Microsoft.AspNetCore.Mvc;
 using MySqlConnector;
 
-
 public class DatabaseControllers : Controller
 {
     [HttpGet("/health")]
